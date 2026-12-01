@@ -39,10 +39,10 @@ create table if not exists public.categories (
 -- 3. User profiles table
 create table if not exists public.user_profiles (
   id uuid primary key,
-  name text not null default 'Alex Morgan',
-  email text not null default 'alex.morgan@taskflow.app',
-  role text not null default 'Product Lead',
-  avatar_url text not null default '/src/assets/images/avatar_alex_morgan_1796110592447.jpg',
+  name text not null default 'Nguyễn Văn Quốc Lâm',
+  email text not null default 'qlam162004@gmail.com',
+  role text not null default 'Frontend Developer',
+  avatar_url text not null default '/src/assets/images/avatar.jpg',
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );

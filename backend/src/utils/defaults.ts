@@ -1,10 +1,10 @@
 import type { UserProfileRecord, UserSettingsRecord } from '../types/task.js';
 
 export const DEFAULT_USER_PROFILE: UserProfileRecord = {
-  name: 'Alex Morgan',
-  email: 'alex.morgan@taskflow.app',
-  role: 'Product Lead',
-  avatarUrl: '/src/assets/images/avatar_alex_morgan_1796110592447.jpg',
+  name: 'Nguyễn Văn Quốc Lâm',
+  email: 'qlam162004@gmail.com',
+  role: 'Frontend Developer',
+  avatarUrl: '/src/assets/images/avatar.jpg',
 };
 
 export const DEFAULT_USER_SETTINGS: UserSettingsRecord = {
