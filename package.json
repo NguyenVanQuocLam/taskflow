@@ -1,0 +1,15 @@
+{
+  "name": "taskflow",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev": "node -e \"import('node:child_process').then(({spawn})=>{const opts={stdio:'inherit',shell:true};const b=spawn('npm',['--prefix','backend','run','dev'],opts);const f=spawn('npm',['--prefix','frontend','run','dev'],opts);const stop=()=>{b.kill();f.kill();process.exit();};process.on('SIGINT',stop);process.on('SIGTERM',stop);})\"",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "lint": "npm --prefix backend run lint && npm --prefix frontend run lint",
+    "test": "npm --prefix backend run test && npm --prefix frontend run test"
+  }
+}
